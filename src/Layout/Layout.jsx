@@ -3,16 +3,12 @@ import Navbar from "../components/Navbar"
 
 
 function Layout() {
-    return (
-
-        <>
-            <Navbar />
-            <Outlet />
-
-        </>
-
-    )
+  return (
+    <>
+    <Navbar/>
+    <Outlet/>
+    </>
+  )
 }
-
 
 export default Layout

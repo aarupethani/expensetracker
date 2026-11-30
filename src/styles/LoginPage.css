@@ -1,16 +1,14 @@
-/* full page */
-
 .login-page {
     width: 100vw;
     height: 100vh;
     display: flex;
-    font-family: "Segoe UI", sans-serif;
+    font-family: 'Segoe UI', sans-serif;
 }
 
-/* left side */
 .login-left {
     width: 50%;
-    background: #fdf1e4;
+    background-color: #fdf1e4;
+    display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -26,13 +24,12 @@
 .login-left h1 {
     font-size: 30px;
     color: #2b2a2a;
-    margin-bottom: 10px;
+    margin-bottom: 10p;
 }
 
 .login-left p {
     font-size: 15px;
     color: #555;
-
 }
 
 .login-right {
@@ -41,7 +38,6 @@
     display: flex;
     justify-content: center;
     align-items: center;
-
 }
 
 .login-card {
@@ -49,10 +45,8 @@
     background: #ffffff;
     padding: 40px;
     border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0);
-
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25)  
 }
-
 .header-row {
     display: flex;
     align-items: center;
@@ -82,7 +76,7 @@ label {
     color: #2b2a2a;
 }
 
-.login-card input {
+.login-card input{
     width: 100%;
     height: 44px;
     margin: 6px 0 14px;
@@ -105,15 +99,11 @@ label {
     border-radius: 6px;
     font-weight: 700;
     cursor: pointer;
-
-
 }
 
 .signin-btn:hover {
-    background: #f1a148;
+    background-color: #f1a148;
 }
-
-/* error */
 
 .validation {
     color: #d80000;
@@ -122,7 +112,6 @@ label {
     margin-bottom: 10px;
 }
 
-/* responsive */
 @media (max-width: 900px) {
     .login-page {
         flex-direction: column;
@@ -137,5 +126,4 @@ label {
     .login-card {
         width: 90%;
     }
-
 }

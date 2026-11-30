@@ -1,25 +1,38 @@
-.ExpenseList {
+.Expenselist {
     width: 75%;
     margin: 40px auto;
-    background-color: #ffffff;
+    background-color: rgb(253, 251, 253);
     color: #2b2a2a;
     padding: 25px;
     border-radius: 12px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
-.ExpenseList.dark {
+.Expenselist.dark {
     background-color: #374151;
     color: #ffffff;
 }
 
-/* header + search */
+.Expenselist.dark.list-search h1, 
+.Expenselist.dark td {
+    color: #ffffff;
+}
+
+.Expenselist.dark td {
+    background-color: #374151;
+    border-bottom-color: #4b5663;
+}
+
+.Expenselist.dark tr:hover td {
+    background-color: #4b5563;
+}
+
+/* header +search */
 .list-search {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 25px;
-
 }
 
 .list-search h1 {
@@ -35,9 +48,7 @@
     font-size: 14px;
 }
 
-
 /* search & filter */
-
 .list-search select,
 .list-search input {
     padding: 8px 12px;
@@ -53,21 +64,19 @@
 .list-search select:focus,
 .list-search input:focus {
     border-color: #5A7ACD;
-    box-shadow: 0 0 0 2px rgba(90, 122, 205, 0.15);
+    box-shadow: 0 0 0 2px rgba(90, 122, 205,0.15);
 }
 
-/* table */
-
-.ExpenseList table {
+/* Table */
+.Expenselist table {
     width: 100%;
     border-collapse: collapse;
     border-radius: 10px;
     overflow: hidden;
 }
 
-/* table header */
-
-.ExpenseList th {
+/* Table header */
+.Expenselist th {
     background-color: #5A7ACD;
     color: #ffffff;
     padding: 12px;
@@ -75,29 +84,27 @@
     font-weight: 500;
 }
 
-/* TABLE ROW */
-
-.ExpenseList td {
+/* Table Rows */
+.Expenselist td {
     padding: 12px;
     border-bottom: 1px solid #eee;
     color: #2b2a2a;
     background-color: #ffffff;
 }
 
-/* table hover effect */
-.ExpenseList tbody tr:hover td {
+/* Table Hover Effect */
+.Expenselist tbody tr:hover td {
     background-color: #ffffff;
-
 }
 
-/* action buttons */
-.table-actions {
+/* Action Button */
+.table-action {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
 }
 
-/* edit button */
+/* Edit Button */
 .btn-edit {
     background-color: #FEB05D;
     color: #2b2a2a;
@@ -114,8 +121,7 @@
     transform: translateY(-2px);
 }
 
-/* delete button */
-
+/* Delete Button */
 .btn-delete {
     background-color: #e74c3c;
     color: #ffffff;
@@ -132,9 +138,9 @@
     transform: translateY(-2px);
 }
 
-/* view button */
+/* View Button */
 .btn-readmore {
-    background: linear-gradient(135deg, #5A7ACD, #7b9bff);
+    background: linear-gradient(135deg, #587bd3,#1940b4);
     color: #ffffff;
     border: none;
     padding: 6px 14px;
@@ -142,7 +148,6 @@
     cursor: pointer;
     font-weight: 500;
     transition: 0.3s;
-
 }
 
 .btn-readmore:hover {
@@ -150,31 +155,26 @@
     box-shadow: 0 4px 10px rgba(90, 122, 205, 0.4);
 }
 
-/* total amount */
-
+/* Total Amount */
 .expense-total td {
     font-weight: 600;
     text-align: right;
     background-color: #ffffff;
     color: #2b2a2a;
-
-
 }
 
-/* empty state */
+/* Empty State */
 .no-data {
     text-align: center;
     padding: 20px;
     color: #888;
-
 }
 
-/* loading and error message */
-.items-message {
+/* Loding and error message */
+.item-message {
     padding: 12px;
     text-align: center;
-    color: #7b9bff;
-
+    color: #7B9BFF;
 }
 
 .items-error {
