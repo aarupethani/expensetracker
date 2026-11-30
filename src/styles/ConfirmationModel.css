@@ -8,7 +8,7 @@
     align-items: center;
     justify-content: center;
     padding: 20px;
-    background-color:  rgb(0, 0, 0, 0.6);
+    background-color: rgb(0, 0, 0, 0.6);
     z-index: 1000;
 }
 
@@ -18,7 +18,7 @@
     padding: 24px;
     border-radius: 12px;
     background: #ffffff;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0,25);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0, 25);
     text-align: center;
 }
 
@@ -63,4 +63,48 @@
 
 .confirmation-delete:hover {
     background: #b91c1c;
+}
+
+/* Light Theme */
+.confirmation-model.light {
+    background-color: white;
+    color: #222;
+}
+
+.confirmation-model.light h2,
+.confirmation-model.light p {
+    color: #222;
+}
+
+/* Dark Theme */
+.confirmation-model.dark {
+    background-color: #2d3748;
+    color: white;
+}
+
+.confirmation-model.dark h2,
+.confirmation-model.dark p {
+    color: white;
+}
+
+/* Cancel Button */
+.confirmation-model.light .confirmation-cancel {
+    background-color: #9ca3af;
+    color: white;
+}
+
+.confirmation-model.dark .confirmation-cancel {
+    background-color: #64748b;
+    color: white;
+}
+
+/* Delete Button */
+.confirmation-model.light .confirmation-delete {
+    background-color: #e92323;
+    color: white;
+}
+
+.confirmation-model.dark .confirmation-delete {
+    background-color: #ff5555;
+    color: white;
 }

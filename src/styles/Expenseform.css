@@ -1,15 +1,15 @@
-/* Main form container */
-.Expenseform {
+/* Main Form container  */
+.expenseform{
     width: 380px;
     background-color: #ffffff;
     padding: 32px;
     margin: 60px auto;
     border-radius: 14px;
-    box-shadow: 0 10px 28px rgb(0, 0, 0,0.12);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
 }
 
-/* Title */
-.Expenseform h1 {
+/* Title  */
+.expenseform h1{
     text-align: center;
     margin-bottom: 25px;
     color: #2B2A2A;
@@ -17,8 +17,8 @@
     font-weight: 600;
 }
 
-/* Lable */
-.Expenseform label {
+/*  Labels */
+.expenseform label{
     display: block;
     margin-top: 18px;
     font-size: 14px;
@@ -26,9 +26,9 @@
     font-weight: 500;
 }
 
-/* input & select */
-.Expenseform input,
-.Expenseform select {
+/* Input & Select */
+.expenseform input,
+.expenseform select{
     width: 100%;
     margin-top: 10px;
     padding: 12px;
@@ -38,28 +38,28 @@
     transition: all 0.3s ease;
 }
 
-/* Focus state*/
-.Expenseform input:focus,
-.Expenseform select:focus {
+/* Focus State */
+.expenseform input:focus,
+.expenseform select:focus{
     outline: none;
     border-color: #5A7ACD;
     box-shadow: 0 0 0 2px rgba(90, 122, 205, 0.2);
 }
 
 /* Select cursor */
-.Expenseform select {
+.expenseform select{
     cursor: pointer;
 }
 
-/* Button container */
-.btn {
+/* Button Container */
+.btn{
     margin-top: 30px;
     display: flex;
     justify-content: center;
 }
 
-/* Submit Button */
-.btn button {
+/* Submit button */
+.btn button{
     width: 100%;
     padding: 12px;
     border-radius: 8px;
@@ -72,61 +72,127 @@
     transition: 0.3s;
 }
 
-/* Button hover */
-.btn button:hover {
+/* Button Hover */
+.btn button:hover{
     background-color: #FEB05D;
     color: #2B2A2A;
 }
 
 /* Button active */
-.btn button:active {
+.btn button:active{
     transform: scale(0.98);
 }
 
-.validation{
+.validation
+{
     color: red;
 }
 
-/* DARK THEME */
 
-.add-expense-page.dark .Expenseform {
+
+/* Dark Theme - Full Add Expense Page */
+.add-expense-page.dark {
+    background-color: #1f2937;
+    min-height: 100vh;
+    color: #ffffff;
+}
+
+/* Dark Form Card */
+.add-expense-page.dark .expenseform {
     background-color: #374151;
-    color: white;
+    color: #ffffff;
+    border: 1px solid #4b5563;
     box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
 }
 
-.add-expense-page.dark .Expenseform h1 {
-    color: white;
+/* Form Heading */
+.add-expense-page.dark .expenseform h1 {
+    color: #ffffff;
 }
 
-.add-expense-page.dark .Expenseform label {
-    color: white;
+/* Labels */
+.add-expense-page.dark .expenseform label {
+    color: #ffffff;
 }
 
-.add-expense-page.dark .Expenseform input,
-.add-expense-page.dark .Expenseform select {
+/* Input Fields */
+.add-expense-page.dark .expenseform input,
+.add-expense-page.dark .expenseform select {
     background-color: #1f2937;
-    color: white;
+    color: #ffffff;
+    border: 1px solid #6b7280;
+}
+
+/* Placeholder */
+.add-expense-page.dark .expenseform input::placeholder {
+    color: #d1d5db;
+}
+
+/* Date field */
+.add-expense-page.dark .expenseform input[type="date"] {
+    color-scheme: dark;
+}
+
+/* Dropdown options */
+.add-expense-page.dark .expenseform select option {
+    background-color: #374151;
+    color: #ffffff;
+}
+
+
+/* Add Expense Page */
+.add-expense-page {
+    display: flow-root;
+    min-height: calc(100vh - 97px);
+    background-color: #f4f6f8;
+    color: #2b2a2a;
+    transition: background-color 0.3s ease;
+}
+
+/* Dark page background */
+.add-expense-page.dark {
+    background-color: #1f2937;
+    color: #ffffff;
+}
+
+/* Dark form card */
+.add-expense-page.dark .expenseform {
+    background-color: #374151;
+    color: #ffffff;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+}
+
+/* Form heading */
+.add-expense-page.dark .expenseform h1 {
+    color: #ffffff;
+}
+
+/* Inputs and select */
+.add-expense-page.dark .expenseform input,
+.add-expense-page.dark .expenseform select {
+    background-color: #1f2937;
+    color: #ffffff;
     border: 1px solid #566174;
 }
 
-.add-expense-page.dark .Expenseform input::placeholder {
+/* Input placeholder */
+.add-expense-page.dark .expenseform input::placeholder {
     color: #cbd5e1;
 }
 
-/* ADD EXPENSE PAGE BACKGROUND */
-
-.add-expense-page {
-    background-color: #f4f6f8;
-    color: #2b2a2a;
-    min-height: calc(100vh - 70px);
-    padding-top: 1px;
-    transition: 0.3s ease;
+/* Dark date picker */
+.add-expense-page.dark .expenseform input[type="date"] {
+    color-scheme: dark;
 }
 
-/* DARK THEME */
-
-.add-expense-page.dark {
-    background-color: #1f2937;
-    color: white;
+/* Labels */
+.add-expense-page.dark .expenseform label {
+    color: #ffffff;
 }
+
+/* Dropdown options */
+.add-expense-page.dark .expenseform select option {
+    background-color: #374151;
+    color: #ffffff;
+}
+

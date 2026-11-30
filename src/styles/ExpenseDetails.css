@@ -1,56 +1,61 @@
-
+/* Page layout */
 .expense-details {
     max-width: 700px;
     margin: 50px auto;
     padding: 0 15px;
-    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-family: "Segoe UI", Tahoma, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.expense-details h1 {
+/* Title */
+.expense-details h1{
     text-align: center;
     margin-bottom: 25px;
-    color: var(--text-color);
+    color: #2B2A2A;
     font-size: 28px;
     font-weight: 600;
 }
 
-.details-card {
-    background: var(--card-bg);
+/* Card */
+.details-card{
+    background: linear-gradient(145deg, #ffffff, #f4f6fb);
     padding: 30px;
     border-radius: 14px;
-    box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
     border-left: 6px solid #5A7ACD;
-    transition: all 0.3s ease;
 }
 
+/* Detail rows */
 .details-card p {
     display: flex;
     justify-content: space-between;
     font-size: 16px;
     padding: 12px 0;
     margin: 0;
-    border-bottom: 1px solid var(--border-color);
-    color: var(--text-color);
+    border-bottom: 1px solid #eaeaea;
+    color: #333;
 }
 
-.details-card p:last-child {
+.details-card p:last-child{
     border-bottom: none;
 }
 
+/* Label */
 .details-card strong {
     color: #5A7ACD;
     font-weight: 600;
 }
 
+/* Value highlight */
 .details-card span {
-    color: var(--text-color);
+    color: #2B2A2A;
     font-weight: 500;
 }
 
-.btn-back {
+/* Back button */
+.btn-back{
     display: block;
     margin: 30px auto 0;
-    background: linear-gradient(135deg, #5A7ACD,#7B9BFF);
+    background: linear-gradient(135deg, #5A7ACD, #7B9BFF);
     color: #ffffff;
     border: none;
     padding: 12px 24px;
@@ -63,5 +68,190 @@
 
 .btn-back:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 15px rgba(90,122,205,0.4);
+    box-shadow: 0 6px 15px rgba(90, 122, 205, 0.4);
+}
+
+
+/* Dark theme */
+.expense-details.dark {
+    color: #ffffff;
+}
+
+/* Dark heading */
+.expense-details.dark h1 {
+    color: #ffffff;
+}
+
+/* Dark details card */
+.expense-details.dark .details-card {
+    background: linear-gradient(145deg, #374151, #1f2937);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+    border-left: 6px solid #7B9BFF;
+}
+
+/* Dark detail rows */
+.expense-details.dark .details-card p {
+    color: #f3f4f6;
+    border-bottom: 1px solid #4b5563;
+}
+
+/* Dark labels */
+.expense-details.dark .details-card strong {
+    color: #93c5fd;
+}
+
+/* Dark values */
+.expense-details.dark .details-card span {
+    color: #ffffff;
+}
+
+/* Smooth transition */
+.expense-details,
+.details-card,
+.details-card p {
+    transition: background 0.3s, color 0.3s;
+}
+
+
+/* FULL PAGE BACKGROUND */
+
+.expense-details-page {
+    background-color: #f4f6f8;
+    color: #2b2a2a;
+    min-height: calc(100vh - 70px);
+    padding-top: 1px;
+    transition: 0.3s ease;
+}
+
+/* DARK PAGE BACKGROUND */
+
+.expense-details-page.dark {
+    background-color: #1f2937;
+    color: white;
+}
+
+/* Page layout */
+
+.expense-details {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 0 15px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title */
+
+.expense-details h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2B2A2A;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+/* Card */
+
+.details-card {
+    background: linear-gradient(145deg, #ffffff, #f4f6fb);
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    border-left: 6px solid #5A7ACD;
+}
+
+/* Detail rows */
+
+.details-card p {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    padding: 12px 0;
+    margin: 0;
+    border-bottom: 1px solid #eaeaea;
+    color: #333;
+}
+
+.details-card p:last-child {
+    border-bottom: none;
+}
+
+/* Label */
+
+.details-card strong {
+    color: #5A7ACD;
+    font-weight: 600;
+}
+
+/* Value highlight */
+
+.details-card span {
+    color: #2B2A2A;
+    font-weight: 500;
+}
+
+/* Back button */
+
+.btn-back {
+    display: block;
+    margin: 30px auto 0;
+    background: linear-gradient(135deg, #5A7ACD, #7B9BFF);
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(90, 122, 205, 0.4);
+}
+
+/* =========================
+   DARK THEME
+========================= */
+
+/* Dark heading */
+
+.expense-details-page.dark .expense-details h1 {
+    color: white;
+}
+
+/* Dark details card */
+
+.expense-details-page.dark .details-card {
+    background: #374151;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+    border-left: 6px solid #5A7ACD;
+}
+
+/* Dark detail rows */
+
+.expense-details-page.dark .details-card p {
+    color: #ffffff;
+    border-bottom: 1px solid #566174;
+}
+
+/* Dark labels */
+
+.expense-details-page.dark .details-card strong {
+    color: #7B9BFF;
+}
+
+/* Dark values */
+
+.expense-details-page.dark .details-card span {
+    color: white;
+}
+
+/* Smooth transition */
+
+.expense-details-page,
+.expense-details,
+.details-card,
+.details-card p {
+    transition: background 0.3s, color 0.3s;
 }
