@@ -87,11 +87,11 @@ export default function ExpenseItemsPage() {
           >
             Next
           </button>
-          
+
         </div>
-        
+
       )}
-     
+
     </main>
   );
 }
