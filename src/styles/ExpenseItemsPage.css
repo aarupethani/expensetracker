@@ -224,6 +224,8 @@
     outline-offset: 3px;
 }
 
+
+
 .items-form-overlay {
     position: fixed;
     z-index: 20;
@@ -263,7 +265,7 @@
     letter-spacing: 1.5px;
 }
 
-.item-form-heading p {
+.add-item-heading p {
     margin-top: 7px;
     color: #737b89;
     font-size: 14px;
@@ -329,6 +331,16 @@
     outline: none;
     border-color: #5a7acd;
     box-shadow: 0 0 0 3px rgba(90, 122, 205, 0.14);
+}
+
+.item-form .item-form-error {
+    margin-top: -6px;
+    color: #d80000;
+    font-size: 12px;
+}
+
+.item-form[aria-invalid="true"] {
+    border-color: #d80000;
 }
 
 .item-form textarea {
@@ -416,43 +428,46 @@
 }
 
 .expense-items.dark .item-form input::placeholder,
-.expense-items.dark .item-form textarea::placeholder{
+.expense-items.dark .item-form textarea::placeholder {
     color: #9ca7b7;
 }
 
 .expense-items.dark .close-item-from:hover,
-.expense-items.dark .cancel-item-button:hover{
+.expense-items.dark .cancel-item-button:hover {
     background: #2b2a2a;
 }
 
-.expense-items.dark .item-form-actions{
+.expense-items.dark .item-form-actions {
     border-color: #596576;
 }
 
-@media(max-width:600px){
-    .expense-items{
+@media(max-width:600px) {
+    .expense-items {
         padding: 30px 5% 48px;
     }
 
-    .items-header{
+    .items-header {
         align-items: flex-start;
         gap: 16px;
     }
 
 
-    .items-header span{
+    .items-header span {
         font-size: 14px;
         line-height: 1.5;
     }
-    .add-item-button{
+
+    .add-item-button {
         min-height: 42px;
         padding: 0 13px;
     }
-    .items-form-overlay{
+
+    .items-form-overlay {
         align-items: start;
         padding: 14px;
     }
-    .item-form-dialog{
+
+    .item-form-dialog {
         margin: auto 0;
         padding: 23px 20px;
     }
