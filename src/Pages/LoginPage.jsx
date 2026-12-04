@@ -24,6 +24,13 @@ export default function LoginPage() {
     setErrors((prev) => ({ ...prev, [name]: "" }));
   };
 
+  const handleImageChange=(event)=>{
+    const file =event.target.files[0];
+    if(!file){
+      return;
+    }
+  }
+
   const handleSubmit = (e) => {
     e.preventDefault();
 
